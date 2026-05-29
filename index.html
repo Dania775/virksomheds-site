@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Layali</title>
+    <link rel="stylesheet" href="styles.css" />
+
+    <link rel="icon" type="image/png" href="images/logo.png" />
+    <style>
+#loginBox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 9999;
+}
+
+#site {
+    display: none;
+}
+</style>
+  </head>
+  <script>
+function login() {
+    let kode = document.getElementById("kode").value;
+
+    if (kode === "ek") {
+        document.getElementById("loginBox").style.display = "none";
+        document.getElementById("site").style.display = "block";
+    } else {
+        alert("Forkert kode");
+    }
+}
+</script>
+  <body>
+    <div id="loginBox">
+      <h2>Indtast kode</h2>
+      <input type="password" id="kode" />
+      <button onclick="login()">Login</button>
+    </div>
+    <header>
+      <div id="site">
+      <a href="https://layalidk.com/" class="logo-box">
+        <h2 class="logo">LAYALI</h2>
+        <p class="tagline">Modesty is part of faith</p>
+      </a>
+
+      <nav>
+        <a href="index.html">Forside</a>
+        <a href="produkter.html">Produkter</a>
+        <a href="blog.html">Blog</a>
+        <a href="omos.html">Om os</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+    </header>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Modest fashion inspiration til sommeren</h1>
+        <p>Guides, stylingtips og inspiration til hijabis.</p>
+        <a href="#" class="button">Læs guides</a>
+      </div>
+    </section>
+    <section class="products">
+      <h2>Sommer Favoritter</h2>
+
+      <div class="product-row">
+        <div class="product-card">
+          <img src="images/sage.webp" alt="" />
+          <h3>Sage - premium jersey</h3>
+          <p>119 kr.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="images/mocha.webp" alt="" />
+          <h3>Mocha - premium jersey</h3>
+          <p>119 kr.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="images/espresso.webp" alt="" />
+          <h3>Espresso - premium jersey</h3>
+          <p>119 kr.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="images/black.webp" alt="" />
+          <h3>Black - premium jersey</h3>
+          <p>119 kr.</p>
+        </div>
+      </div>
+      </div>
+    </section>
+  </body>
+  <footer>
+    <div class="footer-top">
+      <div class="newsletter">
+        <h3>Tilmeld dig vores nyhedsbrev</h3>
+
+        <form class="newsletter-box">
+          <input type="email" placeholder="Mail" required />
+
+          <button type="submit">→</button>
+        </form>
+      </div>
+
+      <div class="footer-info">
+        <p>Layali.dk · CVR 46149327 · layalidk.service@gmail.com</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="country">Danmark | DKK kr.</div>
+
+      <div class="socials">
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+      </div>
+    </div>
+  </footer>
+</html>
